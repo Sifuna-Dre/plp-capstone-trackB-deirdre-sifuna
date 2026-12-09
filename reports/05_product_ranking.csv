@@ -1,0 +1,5 @@
+product,transactions,transaction_value,product_rank
+Send Money,2864,3823065.0,1
+Airtime,2503,3244566.0,2
+Bill Pay,1673,2267472.0,3
+Merchant Pay,1223,1621675.0,4

@@ -1,0 +1,19 @@
+Dataset,Quality dimension,Finding,Audit notes
+users,Completeness,0,Check missing values
+users,Uniqueness,0,Check duplicate rows
+users,Validity,Review required,"Check IDs, dates, amounts and permitted categories"
+users,Consistency,Review required,Check formats and category spelling
+users,Accuracy,Cannot independently verify,No external ground-truth source supplied
+users,Timeliness,Review required,Check date coverage and transaction/signup sequence
+transactions,Completeness,0,Check missing values
+transactions,Uniqueness,0,Check duplicate rows
+transactions,Validity,Review required,"Check IDs, dates, amounts and permitted categories"
+transactions,Consistency,Review required,Check formats and category spelling
+transactions,Accuracy,Cannot independently verify,No external ground-truth source supplied
+transactions,Timeliness,Review required,Check date coverage and transaction/signup sequence
+experiment,Completeness,0,Check missing values
+experiment,Uniqueness,0,Check duplicate rows
+experiment,Validity,Review required,"Check IDs, dates, amounts and permitted categories"
+experiment,Consistency,Review required,Check formats and category spelling
+experiment,Accuracy,Cannot independently verify,No external ground-truth source supplied
+experiment,Timeliness,Review required,Check date coverage and transaction/signup sequence

@@ -1,0 +1,5 @@
+Dataset,Cleaning step,Rows before,Rows after,Rows removed,Reason
+users,Remove duplicate/invalid records,3000,3000,0,"Validate IDs, dates and categories"
+transactions,Remove duplicate/invalid transactions,12000,12000,0,"Validate IDs, amounts and fields"
+transactions,Enforce post-signup dates,12000,8263,3737,Exclude transactions before user signup
+experiment,Remove duplicate/invalid records,3000,3000,0,"Validate users, groups and conversion"

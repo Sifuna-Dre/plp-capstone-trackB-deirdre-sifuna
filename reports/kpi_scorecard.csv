@@ -1,0 +1,7 @@
+KPI,Value,Definition
+Registered users,3000.0,Distinct users in cleaned user table
+Active transacting users,2716.0,Distinct users with at least one valid transaction
+Active user rate (%),90.53,Active transacting users / registered users × 100
+Valid transactions,8263.0,Count of valid cleaned transactions
+Transaction value (KES),10956778.0,Sum of valid transaction amounts
+Average transaction value (KES),1326.0,Transaction value / valid transaction count
