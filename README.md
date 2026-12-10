@@ -138,3 +138,5 @@ The SQL queries are in `sql/queries.sql`.
 **Deirdre Sifuna**  
 GitHub: https://github.com/Sifuna-Dre
 
+## Demo Day Presentation
+[Watch the 10-minute Capstone Presentation on Tella](https://www.tella.com/video/pesapap-growth-analytics-b910f31i)
