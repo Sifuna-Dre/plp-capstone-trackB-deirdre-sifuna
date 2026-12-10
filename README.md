@@ -83,6 +83,16 @@ plp-capstone-trackB-deirdre-sifuna/
 The `notebooks/` directory contains the three ordered notebooks:
 `01_cleaning.ipynb`, `02_eda.ipynb` and `03_analysis.ipynb`.
 
+## 5.1 Direct Links to Key Artifacts
+To ensure easy access for reviewers, here are direct links to the core deliverables:
+- [Cleaning Pipeline Source Code (`src/cleaning.py`)](./src/cleaning.py)
+- [All SQL Queries (`sql/queries.sql`)](./sql/queries.sql)
+- [Executive Summary PDF (`reports/executive_summary.pdf`)](./reports/executive_summary.pdf)
+- [Stakeholder Excel Workbook (`reports/stakeholder_summary.xlsx`)](./reports/stakeholder_summary.xlsx)
+- [Presentation Slides (`reports/slides.pdf`)](./reports/slides.pdf)
+- [Static Dashboard PNG (`reports/dashboard.png`)](./reports/dashboard.png)
+- **[Live Looker Studio Dashboard](https://datastudio.google.com/reporting/c62adf5d-ebb8-4a3d-9674-9bf14298eeab)**
+
 ## 6. How to Run
 
 Clone the repository:
