@@ -80,8 +80,8 @@ plp-capstone-trackB-deirdre-sifuna/
 └── README.md
 ```
 
-The notebooks directory is reserved for the three ordered
-notebooks: cleaning, exploratory analysis and business analysis.
+The `notebooks/` directory contains the three ordered notebooks:
+`01_cleaning.ipynb`, `02_eda.ipynb` and `03_analysis.ipynb`.
 
 ## 6. How to Run
 
@@ -104,8 +104,10 @@ Generate the synthetic source datasets by running:
 python data/generate_data.py
 ```
 
-Run the notebooks in order after they have been added to
-the `notebooks/` directory.
+Run the notebooks in order:
+1. `notebooks/01_cleaning.ipynb`
+2. `notebooks/02_eda.ipynb`
+3. `notebooks/03_analysis.ipynb`
 
 The cleaning module is available at `src/cleaning.py`.
 The SQL queries are in `sql/queries.sql`.
@@ -118,8 +120,7 @@ The SQL queries are in `sql/queries.sql`.
 - Stakeholder workbook: `reports/stakeholder_summary.xlsx`
 - Presentation: `reports/slides.pdf`
 
-**Live dashboard:** To be added after publishing the dashboard
-to a supported dashboard platform.
+**Live dashboard:** [Open PesaPap Growth Analytics Dashboard](https://datastudio.google.com/reporting/c62adf5d-ebb8-4a3d-9674-9bf14298eeab)
 
 ## 8. Limitations
 
@@ -137,7 +138,3 @@ to a supported dashboard platform.
 **Deirdre Sifuna**  
 GitHub: https://github.com/Sifuna-Dre
 
-
-## Live Dashboard
-
-[Open PesaPap Growth Analytics Dashboard](https://datastudio.google.com/reporting/c62adf5d-ebb8-4a3d-9674-9bf14298eeab)
